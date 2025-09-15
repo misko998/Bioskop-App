@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Rezervacija Filmova</string>
+    <string name="drawer_open">Otvaranje menija</string>
+    <string name="drawer_close">Zatvaranje menija</string>
+</resources>

@@ -1,0 +1,40 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editHallName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Naziv sale" />
+
+    <EditText
+        android:id="@+id/editSeatCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Broj sedišta"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/editVipPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cena VIP sedišta"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/editLovePrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cena ljubavnih sedišta"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/editRegularPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cena običnih sedišta"
+        android:inputType="numberDecimal" />
+</LinearLayout>

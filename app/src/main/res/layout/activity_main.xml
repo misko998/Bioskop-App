@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/background_light"
+    tools:context=".MainActivity">
+
+    <!-- Logo aplikacije -->
+    <ImageView
+        android:id="@+id/appLogo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/app_logo"
+        android:layout_marginBottom="40dp"
+        android:contentDescription="Logo aplikacije" />
+
+    <!-- Dugme za Login -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Prijavi se"
+        android:textSize="18sp"
+        android:backgroundTint="@color/loginButton"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:drawableLeft="@drawable/ic_login"
+        android:drawablePadding="10dp"
+        android:gravity="center" />
+
+    <!-- Dugme za Registraciju -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registruj se"
+        android:textSize="18sp"
+        android:backgroundTint="@color/regButton"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:drawableLeft="@drawable/ic_register"
+        android:drawablePadding="10dp"
+        android:gravity="center" />
+</LinearLayout>

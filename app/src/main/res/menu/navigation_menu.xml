@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Jedna grupa stavki koje mogu biti checkable -->
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/baseline_home_24"
+            android:title="Početna" />
+
+        <item
+            android:id="@+id/nav_reservations"
+            android:icon="@drawable/outline_data_check_24"
+            android:title="Rezervisani filmovi" />
+
+        <item
+            android:id="@+id/nav_deposit"
+            android:icon="@drawable/baseline_account_balance_wallet_24"
+            android:title="Depozit" />
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@android:drawable/ic_lock_power_off"
+            android:title="Odjavi se" />
+
+    </group>
+
+</menu>

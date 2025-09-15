@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editMovieTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Naslov filma" />
+
+    <EditText
+        android:id="@+id/editMovieGenre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Žanr filma" />
+
+    <EditText
+        android:id="@+id/editMovieDuration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Trajanje filma (u minutima)"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/editMovieDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Datum (yyyy-MM-dd)"
+        android:enabled="true"
+        android:focusable="false" />
+
+    <EditText
+        android:id="@+id/editMovieTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Vreme (HH:mm)"
+        android:enabled="true"
+        android:focusable="false" />
+
+    <!-- Zamena EditText-a za Spinner za izbor sale -->
+    <Spinner
+        android:id="@+id/editMovieHallSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

@@ -1,0 +1,84 @@
+<!--<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    android:background="@color/background_light"-->
+<!--    android:padding="16dp">-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="vertical"-->
+<!--        android:gravity="center_horizontal">-->
+
+<!--        &lt;!&ndash; Card za poruku dobrodošlice &ndash;&gt;-->
+<!--        <androidx.cardview.widget.CardView-->
+<!--            android:id="@+id/welcomeCard"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginBottom="16dp"-->
+<!--            app:cardCornerRadius="12dp"-->
+<!--            app:cardElevation="6dp"-->
+<!--            android:background="@color/white"-->
+<!--            android:padding="16dp">-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/welcomeText"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Dobrodošao!"-->
+<!--                android:textSize="20sp"-->
+<!--                android:textColor="@color/primary"-->
+<!--                android:textStyle="bold"-->
+<!--                android:gravity="center" />-->
+<!--        </androidx.cardview.widget.CardView>-->
+
+<!--        &lt;!&ndash; GridView za prikaz filmova &ndash;&gt;-->
+<!--        <GridView-->
+<!--            android:id="@+id/moviesGridView"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:horizontalSpacing="16dp"-->
+<!--            android:verticalSpacing="16dp"-->
+<!--            android:numColumns="2"-->
+<!--            android:stretchMode="columnWidth"-->
+<!--            android:layout_marginBottom="16dp"-->
+<!--            android:layout_marginTop="8dp"-->
+<!--            android:clipToPadding="false" />-->
+<!--    </LinearLayout>-->
+<!--</ScrollView>-->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light"
+    android:padding="8dp">
+
+    <!-- Welcome tekst -->
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dobrodošao Korisnik!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/primary"
+        android:layout_marginBottom="16dp" />
+
+    <!-- GridView za prikaz filmova -->
+    <GridView
+        android:id="@+id/moviesGridView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:numColumns="2"
+        android:verticalSpacing="12dp"
+        android:horizontalSpacing="12dp"
+        android:padding="8dp"
+        android:scrollbars="vertical"
+        android:layout_gravity="center" />
+
+</LinearLayout>
+

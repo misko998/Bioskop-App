@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_halls"
+        android:title="Projekcije"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_movies"
+        android:title="Filmovi"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_users"
+        android:title="Korisnici"
+        app:showAsAction="always" />
+</menu>

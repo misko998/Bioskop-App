@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Spinner
+        android:id="@+id/dateSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Odaberite datum" />
+
+    <Spinner
+        android:id="@+id/timeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Odaberite vreme" />
+
+    <TextView
+        android:id="@+id/vipPriceText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VIP karta: " />
+
+    <TextView
+        android:id="@+id/lovePriceText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ljubavna karta: " />
+
+    <TextView
+        android:id="@+id/standardPriceText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Standard karta: " />
+
+    <EditText
+        android:id="@+id/vipInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Unesite broj VIP karata" />
+
+    <EditText
+        android:id="@+id/loveInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Unesite broj ljubavnih karata" />
+
+    <EditText
+        android:id="@+id/standardInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Unesite broj standard karata" />
+
+    <Button
+        android:id="@+id/confirmButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Potvrdi" />
+
+    <TextView
+        android:id="@+id/totalPriceText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textStyle="bold" />
+</LinearLayout>

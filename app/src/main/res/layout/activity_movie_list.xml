@@ -1,0 +1,25 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/background_light">
+
+    <ListView
+        android:id="@+id/movieListView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/light_gray"
+        android:dividerHeight="2dp"
+        android:padding="8dp"
+        android:layout_above="@+id/emptyMovieMessage" />
+
+    <TextView
+        android:id="@+id/emptyMovieMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trenutno nema nijednog filma"
+        android:visibility="gone"
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:layout_centerInParent="true" />
+</RelativeLayout>
